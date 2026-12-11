@@ -23,8 +23,8 @@
       "email": "erik.putrycz@ssc-spc.gc.ca",
       "role": "direct_member",
       "status": "active",
-      "last_public_activity_at": "2026-12-10T05:02:54Z",
-      "last_public_activity_event": "PullRequestEvent",
+      "last_public_activity_at": "2026-12-10T21:24:53Z",
+      "last_public_activity_event": "DeleteEvent",
       "last_public_activity_repo": "ssc-sp/datahub-portal"
     },
     {
@@ -32,9 +32,9 @@
       "email": "simon.wang@ssc-spc.gc.ca",
       "role": "direct_member",
       "status": "active",
-      "last_public_activity_at": "2026-12-09T19:25:39Z",
+      "last_public_activity_at": "2026-12-11T12:21:15Z",
       "last_public_activity_event": "PullRequestReviewEvent",
-      "last_public_activity_repo": "ssc-sp/.github"
+      "last_public_activity_repo": "ssc-sp/datahub-images"
     },
     {
       "username": "deb-h576",
@@ -59,9 +59,9 @@
       "email": "sean.stilwell@ssc-spc.gc.ca",
       "role": "direct_member",
       "status": "active",
-      "last_public_activity_at": "2026-12-09T19:25:41Z",
+      "last_public_activity_at": "2026-12-11T15:51:02Z",
       "last_public_activity_event": "PullRequestEvent",
-      "last_public_activity_repo": "ssc-sp/.github"
+      "last_public_activity_repo": "ssc-sp/fsdh-demo-app-streamlit"
     },
     {
       "username": "SSC-JDegouffe",
@@ -104,7 +104,7 @@
       "email": "nabeel.bader@ssc-spc.gc.ca",
       "role": "direct_member",
       "status": "active",
-      "last_public_activity_at": "2026-12-09T16:26:48Z",
+      "last_public_activity_at": "2026-12-10T21:24:50Z",
       "last_public_activity_event": "PullRequestEvent",
       "last_public_activity_repo": "ssc-sp/datahub-portal"
     },
@@ -113,7 +113,7 @@
       "email": "john.bain@ssc-spc.gc.ca",
       "role": "direct_member",
       "status": "active",
-      "last_public_activity_at": "2026-10-30T19:00:07Z",
+      "last_public_activity_at": "2026-12-11T12:21:18Z",
       "last_public_activity_event": "PullRequestEvent",
       "last_public_activity_repo": "ssc-sp/datahub-images"
     }
