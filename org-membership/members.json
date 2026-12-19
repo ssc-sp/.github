@@ -104,8 +104,8 @@
       "email": "nabeel.bader@ssc-spc.gc.ca",
       "role": "direct_member",
       "status": "active",
-      "last_public_activity_at": "2026-12-17T20:24:24Z",
-      "last_public_activity_event": "PullRequestEvent",
+      "last_public_activity_at": "2026-12-17T20:24:25Z",
+      "last_public_activity_event": "PushEvent",
       "last_public_activity_repo": "ssc-sp/datahub-docs"
     },
     {
