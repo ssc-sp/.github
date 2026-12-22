@@ -2,6 +2,8 @@
 
 ## Continual Compliance | Conformité continue
 
+### Access Control | Contrôle d'accès
+
 <!-- prettier-ignore-start -->
 | Control | Continual Validation |
 | --- | --- |

@@ -1,101 +1,29 @@
-<!-- markdownlint-disable-file MD013 -->
+[English](#ssc-science-program) | [Français](#programme-scientifique-spc)
 
-# SSC Science Program | Programme scientifique SPC
+# SSC Science Program
 
-## Continual Compliance | Conformité continue
+[Contributing](CONTRIBUTING.md) | [Code of Conduct](CODE_OF_CONDUCT.md) | [Security](SECURITY.md) | [Organization Status](https://github.com/ssc-sp/.github)
 
-<!-- prettier-ignore-start -->
-| Control | Continual Validation |
-| --- | --- |
-| AC-1 | [![Manage Org Members](https://github.com/ssc-sp/.github/actions/workflows/manage-org-members.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-org-members.yml) |
-| AC-2 | [![Manage Organization Teams](https://github.com/ssc-sp/.github/actions/workflows/manage-org-teams.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-org-teams.yml) [![JIT Org Admin](https://github.com/ssc-sp/.github/actions/workflows/manage-org-admin.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-org-admin.yml) [![JIT Org Admin Cleanup](https://github.com/ssc-sp/.github/actions/workflows/manage-org-admin-cleanup.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-org-admin-cleanup.yml) [![Manage Inactive Members](https://github.com/ssc-sp/.github/actions/workflows/manage-org-members-cleanup.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-org-members-cleanup.yml) [![Update Member Public Activity](https://github.com/ssc-sp/.github/actions/workflows/manage-org-members-lastseen.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-org-members-lastseen.yml) |
-| AC-3 | [![Branch Protection Rulesets](https://github.com/ssc-sp/.github/actions/workflows/manage-repo-rulesets.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-repo-rulesets.yml) [![Deploy Repository Settings](https://github.com/ssc-sp/.github/actions/workflows/manage-repo-settings.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-repo-settings.yml) |
-<!-- prettier-ignore-end -->
-
-## Repository Health Dashboard | Tableau de bord de la santé du dépôt
-
-### [.github](https://github.com/ssc-sp/.github)
-
-![GitHub stars](https://img.shields.io/github/stars/ssc-sp/.github?style=social)
-![GitHub forks](https://img.shields.io/github/forks/ssc-sp/.github?style=social)
-
-![Last Commit](https://img.shields.io/github/last-commit/ssc-sp/.github)
-![Contributors](https://img.shields.io/github/contributors/ssc-sp/.github)
-![Pull Requests](https://img.shields.io/github/issues-pr/ssc-sp/.github)
-![Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/ssc-sp/.github)
-
-[![Secret Scan](https://github.com/ssc-sp/.github/actions/workflows/cron-secret-scanning.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/cron-secret-scanning.yml)
-[![CodeQL](https://github.com/ssc-sp/.github/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/github-code-scanning/codeql)
-[![Update Scanning](https://github.com/ssc-sp/.github/actions/workflows/cron-renovate-update.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/cron-renovate-update.yml)
-
-### [datahub-portal](https://github.com/ssc-sp/datahub-portal)
-
-![GitHub stars](https://img.shields.io/github/stars/ssc-sp/datahub-portal?style=social)
-![GitHub forks](https://img.shields.io/github/forks/ssc-sp/datahub-portal?style=social)
-
-![Last Commit](https://img.shields.io/github/last-commit/ssc-sp/datahub-portal)
-![Contributors](https://img.shields.io/github/contributors/ssc-sp/datahub-portal)
-![Pull Requests](https://img.shields.io/github/issues-pr/ssc-sp/datahub-portal)
-![Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/ssc-sp/datahub-portal)
-
-[![Secret Scan](https://github.com/ssc-sp/datahub-portal/actions/workflows/secret-scanning.yml/badge.svg)](https://github.com/ssc-sp/datahub-portal/actions/workflows/secret-scanning.yml)
-[![CodeQL](https://github.com/ssc-sp/datahub-portal/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/ssc-sp/datahub-portal/actions/workflows/github-code-scanning/codeql)
-
-### [fsdh-pfds-docs](https://github.com/ssc-sp/fsdh-pfds-docs)
-
-![GitHub stars](https://img.shields.io/github/stars/ssc-sp/fsdh-pfds-docs?style=social)
-![GitHub forks](https://img.shields.io/github/forks/ssc-sp/fsdh-pfds-docs?style=social)
-
-![Last Commit](https://img.shields.io/github/last-commit/ssc-sp/fsdh-pfds-docs)
-![Contributors](https://img.shields.io/github/contributors/ssc-sp/fsdh-pfds-docs)
-![Pull Requests](https://img.shields.io/github/issues-pr/ssc-sp/fsdh-pfds-docs)
-![Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/ssc-sp/fsdh-pfds-docs)
-
-[![Secret Scan](https://github.com/ssc-sp/fsdh-pfds-docs/actions/workflows/secret-scanning.yml/badge.svg)](https://github.com/ssc-sp/fsdh-pfds-docs/actions/workflows/secret-scanning.yml)
-[![CodeQL](https://github.com/ssc-sp/fsdh-pfds-docs/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/ssc-sp/fsdh-pfds-docs/actions/workflows/github-code-scanning/codeql)
-
-### [datahub-images](https://github.com/ssc-sp/datahub-images)
-
-![GitHub stars](https://img.shields.io/github/stars/ssc-sp/datahub-images?style=social)
-![GitHub forks](https://img.shields.io/github/forks/ssc-sp/datahub-images?style=social)
-
-![Last Commit](https://img.shields.io/github/last-commit/ssc-sp/datahub-images)
-![Contributors](https://img.shields.io/github/contributors/ssc-sp/datahub-images)
-![Pull Requests](https://img.shields.io/github/issues-pr/ssc-sp/datahub-images)
-![Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/ssc-sp/datahub-images)
-
-[![Secret Scan](https://github.com/ssc-sp/datahub-images/actions/workflows/secret-scanning.yml/badge.svg)](https://github.com/ssc-sp/datahub-images/actions/workflows/secret-scanning.yml)
-[![CodeQL](https://github.com/ssc-sp/datahub-images/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/ssc-sp/datahub-images/actions/workflows/github-code-scanning/codeql)
-
-### [guest-inviter-service](https://github.com/ssc-sp/guest-inviter-service)
-
-![GitHub stars](https://img.shields.io/github/stars/ssc-sp/guest-inviter-service?style=social)
-![GitHub forks](https://img.shields.io/github/forks/ssc-sp/guest-inviter-service?style=social)
-
-![Last Commit](https://img.shields.io/github/last-commit/ssc-sp/guest-inviter-service)
-![Contributors](https://img.shields.io/github/contributors/ssc-sp/guest-inviter-service)
-![Pull Requests](https://img.shields.io/github/issues-pr/ssc-sp/guest-inviter-service)
-![Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/ssc-sp/guest-inviter-service)
-
-[![Secret Scan](https://github.com/ssc-sp/guest-inviter-service/actions/workflows/cron-secret-scanning.yml/badge.svg)](https://github.com/ssc-sp/guest-inviter-service/actions/workflows/cron-secret-scanning.yml)
-[![CodeQL](https://github.com/ssc-sp/guest-inviter-service/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/ssc-sp/guest-inviter-service/actions/workflows/github-code-scanning/codeql)
-[![Update Scanning](https://github.com/ssc-sp/.github/actions/workflows/cron-renovate-update.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/cron-renovate-update.yml)
-
-### [status-statut](https://github.com/ssc-sp/status-statut)
-
-![GitHub stars](https://img.shields.io/github/stars/ssc-sp/status-statut?style=social)
-![GitHub forks](https://img.shields.io/github/forks/ssc-sp/status-statut?style=social)
-
-![Last Commit](https://img.shields.io/github/last-commit/ssc-sp/status-statut)
-![Contributors](https://img.shields.io/github/contributors/ssc-sp/status-statut)
-![Pull Requests](https://img.shields.io/github/issues-pr/ssc-sp/status-statut)
-![Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/ssc-sp/status-statut)
-
-[![Secret Scan](https://github.com/ssc-sp/status-statut/actions/workflows/cron-secret-scanning.yaml/badge.svg)](https://github.com/ssc-sp/status-statut/actions/workflows/cron-secret-scanning.yaml)
-[![CodeQL](https://github.com/ssc-sp/status-statut/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/ssc-sp/status-statut/actions/workflows/github-code-scanning/codeql)
+Organization for the [Shared Services Canada (SSC)](https://www.canada.ca/en/shared-services.html) Science Program. We deliver innovative enterprise data solutions to foster collaboration within the Government of Canada science community.
 
 ## Licence
 
 Unless otherwise noted, the source code of this project is covered under Crown Copyright, Government of Canada, and is distributed under the [MIT Licence](LICENSE).
 
+## Official Languages
+
+In accordance with the Government of Canada's [Guide for Publishing Open Source Code](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/open-source-software/guide-for-publishing-open-source-code.html), the Policy on Official Languages does not apply to software source code, including inline comments. Consequently, source code in this organization may be available in only one official language.
+
+# Programme scientifique SPC
+
+[Contribuer](CONTRIBUTING.md) | [Code de conduite](CODE_OF_CONDUCT.md) | [Sécurité](SECURITY.md) | [Statut de l'organisation](https://github.com/ssc-sp/.github)
+
+Organisation du Programme scientifique de [Services partagés Canada (SPC)](https://www.canada.ca/fr/services-partages.html). Nous fournissons des solutions de données d'entreprise innovantes pour favoriser la collaboration au sein de la communauté scientifique du gouvernement du Canada.
+
+## Licence
+
 Sauf indication contraire, le code source de ce projet est protégé par le droit d'auteur de la Couronne du gouvernement du Canada et distribué sous la [licence MIT](LICENSE).
+
+## Langues officielles
+
+Conformément au [Guide pour la publication du code source libre](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/logiciels-libres/guide-pour-la-publication-du-code-source-libre.html) du gouvernement du Canada, la Politique sur les langues officielles ne s'applique pas au code source des logiciels, y compris les commentaires en ligne. Par conséquent, le code source de cette organisation peut être disponible dans une seule langue officielle.
