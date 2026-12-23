@@ -116,6 +116,15 @@
       "last_public_activity_at": "2026-12-10T22:56:23Z",
       "last_public_activity_event": "PushEvent",
       "last_public_activity_repo": "ssc-sp/datahub-images"
+    },
+    {
+      "username": "stevensongossagessc",
+      "email": "stevenson.gossage@ssc-spc.gc.ca",
+      "role": "direct_member",
+      "status": "active",
+      "last_public_activity_at": null,
+      "last_public_activity_event": null,
+      "last_public_activity_repo": null
     }
   ]
 }
