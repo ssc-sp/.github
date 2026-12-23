@@ -2,7 +2,7 @@
 
 # SSC Science Program
 
-[Contributing](CONTRIBUTING.md) | [Code of Conduct](CODE_OF_CONDUCT.md) | [Security](SECURITY.md) | [Organization Status](https://github.com/ssc-sp/.github)
+[Contributing](https://github.com/ssc-sp/.github/blob/main/CONTRIBUTING.md) | [Code of Conduct](https://github.com/ssc-sp/.github/blob/main/CODE_OF_CONDUCT.md) | [Security](https://github.com/ssc-sp/.github/blob/main/SECURITY.md) | [Organization Status](https://github.com/ssc-sp/.github)
 
 Organization for the [Shared Services Canada (SSC)](https://www.canada.ca/en/shared-services.html) Science Program. We deliver innovative enterprise data solutions to foster collaboration within the Government of Canada science community.
 
@@ -18,7 +18,7 @@ In accordance with the Government of Canada's [Guide for Publishing Open Source 
 
 # Programme scientifique SPC
 
-[Contribuer](CONTRIBUTING.md) | [Code de conduite](CODE_OF_CONDUCT.md) | [Sécurité](SECURITY.md) | [Statut de l'organisation](https://github.com/ssc-sp/.github)
+[Contribuer](https://github.com/ssc-sp/.github/blob/main/CONTRIBUTING.md) | [Code de conduite](https://github.com/ssc-sp/.github/blob/main/CODE_OF_CONDUCT.md) | [Sécurité](https://github.com/ssc-sp/.github/blob/main/SECURITY.md) | [Statut de l'organisation](https://github.com/ssc-sp/.github)
 
 Organisation du Programme scientifique de [Services partagés Canada (SPC)](https://www.canada.ca/fr/services-partages.html). Nous fournissons des solutions de données d'entreprise innovantes pour favoriser la collaboration au sein de la communauté scientifique du gouvernement du Canada.
 
