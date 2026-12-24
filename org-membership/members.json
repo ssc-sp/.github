@@ -67,7 +67,7 @@
       "username": "SSC-JDegouffe",
       "email": "julien.degouffe@ssc-spc.gc.ca",
       "role": "direct_member",
-      "status": "active",
+      "status": "inactive",
       "last_public_activity_at": "2026-09-24T15:55:38Z",
       "last_public_activity_event": "PullRequestReviewEvent",
       "last_public_activity_repo": "ssc-sp/guest-inviter-service"
