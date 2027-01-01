@@ -59,9 +59,9 @@
       "email": "sean.stilwell@ssc-spc.gc.ca",
       "role": "direct_member",
       "status": "active",
-      "last_public_activity_at": "2026-12-30T14:38:58Z",
-      "last_public_activity_event": "DeleteEvent",
-      "last_public_activity_repo": "ssc-sp/datahub-portal"
+      "last_public_activity_at": "2026-12-31T18:18:41Z",
+      "last_public_activity_event": "PullRequestEvent",
+      "last_public_activity_repo": "ssc-sp/fsdh-pfds-crm"
     },
     {
       "username": "SSC-JDegouffe",
@@ -95,8 +95,8 @@
       "email": "Anojan.Sivaranjan@ssc-spc.gc.ca",
       "role": "direct_member",
       "status": "active",
-      "last_public_activity_at": "2026-10-14T15:54:57Z",
-      "last_public_activity_event": "CreateEvent",
+      "last_public_activity_at": "2026-12-31T18:18:39Z",
+      "last_public_activity_event": "PullRequestReviewEvent",
       "last_public_activity_repo": "ssc-sp/fsdh-pfds-crm"
     },
     {
