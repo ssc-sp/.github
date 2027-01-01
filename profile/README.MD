@@ -1,44 +1,33 @@
-<!-- markdownlint-disable-file MD013 -->
+[English](#ssc-science-program) | [Français](#programme-scientifique-spc)
 
-# Welcome
+# SSC Science Program
 
-## Continual Compliance
+[Contributing](https://github.com/ssc-sp/.github/blob/main/CONTRIBUTING.md) | [Code of Conduct](https://github.com/ssc-sp/.github/blob/main/CODE_OF_CONDUCT.md) | [Security](https://github.com/ssc-sp/.github/blob/main/SECURITY.md) | [Organization Status](https://github.com/ssc-sp/.github)
 
-<!-- prettier-ignore-start -->
-| Control | Continual Validation |
-| --- | --- |
-| AC-1 | [![Manage Org Members](https://github.com/ssc-sp/.github/actions/workflows/manage-org-members.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-org-members.yml) |
-| AC-2 | [![Manage Organization Teams](https://github.com/ssc-sp/.github/actions/workflows/manage-org-teams.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-org-teams.yml) [![JIT Org Admin](https://github.com/ssc-sp/.github/actions/workflows/manage-org-admin.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-org-admin.yml) [![JIT Org Admin Cleanup](https://github.com/ssc-sp/.github/actions/workflows/manage-org-admin-cleanup.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-org-admin-cleanup.yml) [![Manage Inactive Members](https://github.com/ssc-sp/.github/actions/workflows/manage-org-members-cleanup.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-org-members-cleanup.yml) [![Update Member Public Activity](https://github.com/ssc-sp/.github/actions/workflows/manage-org-members-lastseen.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-org-members-lastseen.yml) |
-| AC-3 | [![Branch Protection Rulesets](https://github.com/ssc-sp/.github/actions/workflows/manage-repo-rulesets.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-repo-rulesets.yml) [![Deploy Repository Settings](https://github.com/ssc-sp/.github/actions/workflows/manage-repo-settings.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/manage-repo-settings.yml) |
-<!-- prettier-ignore-end -->
+Organization for the [Shared Services Canada (SSC)](https://www.canada.ca/en/shared-services.html) Science Program. We deliver innovative enterprise data solutions to foster collaboration within the Government of Canada science community.
 
-## Repository Health Dashboard
+## Licence
 
-### ![.github](https://github.com/ssc-sp/.github)
+Unless otherwise noted, the source code of this organization is covered under Crown Copyright, Government of Canada, and is distributed under the [MIT Licence](LICENSE).
 
-![GitHub stars](https://img.shields.io/github/stars/ssc-sp/.github?style=social)
-![GitHub forks](https://img.shields.io/github/forks/ssc-sp/.github?style=social)
+The Canada wordmark and related graphics associated with this distribution are protected under trademark law and copyright law. No permission is granted to use them outside the parameters of the Government of Canada's corporate identity program. For more information, see [Federal identity requirements](https://www.canada.ca/en/treasury-board-secretariat/topics/government-communications/federal-identity-requirements.html).
 
-![Last Commit](https://img.shields.io/github/last-commit/ssc-sp/.github) ![Pull Requests](https://img.shields.io/github/issues-pr/ssc-sp/.github) ![Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/ssc-sp/.github) [![Secret Scan](https://github.com/ssc-sp/.github/actions/workflows/cron-secret-scanning.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/cron-secret-scanning.yml) [![CodeQL](https://github.com/ssc-sp/.github/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/github-code-scanning/codeql) [![Update Scanning](https://github.com/ssc-sp/.github/actions/workflows/cron-renovate-update.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/cron-renovate-update.yml)
+## Official Languages
 
-### ![datahub-portal](https://github.com/ssc-sp/datahub-portal)
+In accordance with the Government of Canada's [Guide for Publishing Open Source Code](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/open-source-software/guide-for-publishing-open-source-code.html), the Policy on Official Languages does not apply to software source code, including inline comments. Consequently, source code in this organization may be available in only one official language.
 
-![GitHub stars](https://img.shields.io/github/stars/ssc-sp/datahub-portal?style=social)
-![GitHub forks](https://img.shields.io/github/forks/ssc-sp/datahub-portal?style=social)
+# Programme scientifique SPC
 
-![Last Commit](https://img.shields.io/github/last-commit/ssc-sp/datahub-portal) ![Pull Requests](https://img.shields.io/github/issues-pr/ssc-sp/datahub-portal) ![Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/ssc-sp/datahub-portal) [![Secret Scan](https://github.com/ssc-sp/datahub-portal/actions/workflows/secret-scanning.yml/badge.svg)](https://github.com/ssc-sp/datahub-portal/actions/workflows/secret-scanning.yml) [![CodeQL](https://github.com/ssc-sp/datahub-portal/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/ssc-sp/datahub-portal/actions/workflows/github-code-scanning/codeql)
+[Contribuer](https://github.com/ssc-sp/.github/blob/main/CONTRIBUTING.md) | [Code de conduite](https://github.com/ssc-sp/.github/blob/main/CODE_OF_CONDUCT.md) | [Sécurité](https://github.com/ssc-sp/.github/blob/main/SECURITY.md) | [Statut de l'organisation](https://github.com/ssc-sp/.github)
 
-### ![guest-inviter-service](https://github.com/ssc-sp/guest-inviter-service)
+Organisation du Programme scientifique de [Services partagés Canada (SPC)](https://www.canada.ca/fr/services-partages.html). Nous fournissons des solutions de données d'entreprise innovantes pour favoriser la collaboration au sein de la communauté scientifique du gouvernement du Canada.
 
-![GitHub stars](https://img.shields.io/github/stars/ssc-sp/guest-inviter-service?style=social)
-![GitHub forks](https://img.shields.io/github/forks/ssc-sp/guest-inviter-service?style=social)
+## Licence
 
-![Last Commit](https://img.shields.io/github/last-commit/ssc-sp/guest-inviter-service) ![Pull Requests](https://img.shields.io/github/issues-pr/ssc-sp/guest-inviter-service) ![Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/ssc-sp/guest-inviter-service) [![Secret Scan](https://github.com/ssc-sp/guest-inviter-service/actions/workflows/cron-secret-scanning.yml/badge.svg)](https://github.com/ssc-sp/guest-inviter-service/actions/workflows/cron-secret-scanning.yml) [![CodeQL](https://github.com/ssc-sp/guest-inviter-service/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/ssc-sp/guest-inviter-service/actions/workflows/github-code-scanning/codeql) [![Update Scanning](https://github.com/ssc-sp/.github/actions/workflows/cron-renovate-update.yml/badge.svg)](https://github.com/ssc-sp/.github/actions/workflows/cron-renovate-update.yml)
+Sauf indication contraire, le code source de cette organisation est protégé par le droit d'auteur de la Couronne du gouvernement du Canada et distribué sous la [licence MIT](LICENSE).
 
+Le mot-symbole « Canada » et les éléments graphiques connexes liés à cette distribution sont protégés en vertu des lois portant sur les marques de commerce et le droit d'auteur. Aucune autorisation n'est accordée pour leur utilisation à l'extérieur des paramètres du programme de coordination de l'image de marque du gouvernement du Canada. Pour obtenir davantage de renseignements à ce sujet, veuillez consulter les [Exigences pour l'image de marque](https://www.canada.ca/fr/secretariat-conseil-tresor/sujets/communications-gouvernementales/exigences-image-marque.html).
 
-### ![status-statut](https://github.com/ssc-sp/status-statut)
+## Langues officielles
 
-![GitHub stars](https://img.shields.io/github/stars/ssc-sp/status-statut?style=social)
-![GitHub forks](https://img.shields.io/github/forks/ssc-sp/status-statut?style=social)
-
-![Last Commit](https://img.shields.io/github/last-commit/ssc-sp/status-statut) ![Pull Requests](https://img.shields.io/github/issues-pr/ssc-sp/status-statut) ![Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/ssc-sp/status-statut) [![Secret Scan](https://github.com/ssc-sp/status-statut/actions/workflows/cron-secret-scanning.yaml/badge.svg)](https://github.com/ssc-sp/status-statut/actions/workflows/cron-secret-scanning.yaml) [![CodeQL](https://github.com/ssc-sp/status-statut/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/ssc-sp/status-statut/actions/workflows/github-code-scanning/codeql)
+Conformément au [Guide pour la publication du code source libre](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/logiciels-libres/guide-pour-la-publication-du-code-source-libre.html) du gouvernement du Canada, la Politique sur les langues officielles ne s'applique pas au code source des logiciels, y compris les commentaires en ligne. Par conséquent, le code source de cette organisation peut être disponible dans une seule langue officielle.
